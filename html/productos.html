@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Catálogo de Productos</title>
+        <link rel="stylesheet" type="text/css" href="../estatico/css/catalogo.css">
+        
+        <link rel="stylesheet" type="text/css" href="../estatico/css/general.css">
+    </head>
+    <body>
+        <header class="buscador-seccion">
+            
+        <a href="tallerportada.html">inicio</a>
+    <div class="buscador-contenedor">
+        <h2>Busca el repuesto para tu vehículo</h2>
+        <div class="buscador-controles">
+            <input type="text" placeholder="¿Qué estás buscando? (Ej: Pantalla)">
+            <select>
+                <option value="">Selecciona tu vehículo</option>
+                <option value="toyota">Toyota</option>
+                <option value="chevrolet">Chevrolet</option>
+                <option value="kia">Kia</option>
+            </select>
+            <button class="btn-buscar">BUSCAR</button>
+        </div>
+    </div>
+</header>
+<main class="catalogo-container">
+    <header class="catalogo-header">
+        <h1>Catálogo de Productos</h1>
+        <p>Equipamiento de alta tecnología para tu vehículo</p>
+    </header>
+
+    <div class="productos-grid">
+        
+        <article class="producto-card">
+            <div class="producto-imagen">
+                <img src="../estatico/img/productos/pantalla-9pulgadas.png" alt="Pantalla Android">
+            </div>
+            <div class="producto-info">
+                <h3>Pantalla Android 9"</h3>
+                <p>Sistema multimedia con GPS, Bluetooth y MirrorLink para todas las marcas.</p>
+                <span class="precio">$90.00</span>
+                <button class="btn-comprar">Consultar por WhatsApp</button>
+            </div>
+        </article>
+
+        <article class="producto-card">
+            <div class="producto-imagen">
+                <img src="../estatico/img/productos/focoh4.jpg" alt="Iluminación LED">
+            </div>
+            <div class="producto-info">
+                <h3>Juegos de luz led h4</h3>
+                <p>Iluminación de alto rendimiento con sistema de enfriamiento activo.</p>
+                <span class="precio">35.00</span>
+                <button class="btn-comprar">Consultar por WhatsApp</button>
+            </div>
+        </article>
+
+        <article class="producto-card">
+            <div class="producto-imagen">
+                <img src="../estatico/img/productos/camara-de-retro.jpg" alt="Cámara de retro">
+            </div>
+            <div class="producto-info">
+                <h3>Cámara de Retroceso</h3>
+                <p>Sensor de estacionamiento nocturno con líneas de guía dinámicas.</p>
+                <span class="precio">$10.00</span>
+                <button class="btn-comprar">Consultar por WhatsApp</button>
+            </div>
+        </article>
+
+    </div>
+</main>
+<div class="productos-grid" id="contenedor-productos">
+    </div>
+    </body>
+</html>

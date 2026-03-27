@@ -1,0 +1,198 @@
+body{
+    
+    background-color: #1e293b;
+    margin: 0;
+    padding: 20px;
+    width: auto;
+    
+    
+}
+
+
+h1{
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    border-radius:9px;
+    text-align: center;
+    flex-direction:column;
+    font-family: monserrat;
+}
+
+aside{
+    background:#2c3e50 ;
+    color:#f4f4f4;
+    padding: 10px;
+    margin: 9px;
+    border-radius: 9px;
+    margin-top: 20px;
+    display: flex;
+    font-family: monserrat;
+}
+.status-activo{
+    background: #e74c3c;
+    color: white;
+}
+.status-descanso{
+    background-color: #27ae60;
+    color:white;
+}
+
+header{
+    background:#e67e22 ;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin:10px 15px
+    border-radius 9px;
+    font-family: monserrat;
+}
+.contendor-principal{
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+
+}
+aside nav ul li {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #34495e;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: monserrat;
+}
+
+
+aside nav ul li:hover {
+    background-color: #3498db;
+}
+main {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    font-family: monserrat;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    font-family: monserrat;
+    
+}
+th {
+    background-color: #34495e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-family: monserrat;
+}
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-family: monserrat;
+}
+.status-rojo {
+    background-color: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-family: monserrat;
+    
+}
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); /* Los pone en columnas automáticas */
+    gap: 10px; /* Espacio entre cada campo */
+    background: white;
+    padding: 10px;
+    border-radius: 20px;
+    font-family: monserrat;
+    
+}
+input, select {
+    width: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: monserrat;
+    
+}
+button[type="submit"] {
+    background-color: #27ae60; /* Verde */
+    color: white;
+    padding: 10px ;
+    border-radius: 9px;
+    margin:10px;
+    width: auto;
+    font-family: monserrat;
+}
+.contenedor-busqueda {
+    display: flex !important; /* El !important obliga al navegador a obedecer */
+    flex-direction: row !important; /* Asegura que sea una fila */
+    align-items: stretch; /* Hace que ambos tengan la misma altura */
+    max-width: 500px;
+    margin: 10px 0;
+    
+}
+.contenedor-busqueda input {
+    flex: 1; /* El input se estira todo lo que puede */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-right: none; /* Quita la línea entre el input y el botón */
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    color:white;
+}
+
+.contenedor-busqueda button {
+    background-color: #007bff;
+    color: white;
+    border: 1px solid #007bff;
+    padding: 0 20px;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+    white-space: nowrap; 
+    color:white;
+    font-family: monserrat;
+}
+
+p{
+    background:#2c3e50;
+    padding: 15px;
+    margin:30px;
+    color:white;
+    border-radius: 9px;
+    max-width: 400px;
+    width: 100%;
+    font-family: monserrat;
+}
+
+h2{
+    color:white;
+    font-family: monserrat;
+}
+h3{
+    color:white;
+    font-family: monserrat;
+}
+h4{
+    color:white;
+    font-family: monserrat;
+}
+
+button{
+    color:white;
+    background: #27ae60;
+    padding: 10px;
+    margin: auto;
+    width: auto;
+    border-radius: 9px;
+    font-family: monserrat;
+    
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Administrador</title>
+        <link rel="stylesheet" href="../../estatico/css/admin.css">
+        <link rel="stylesheet" href="../../estatico/css/fonts.css">
+    </head>
+    <body>
+        <h1>Bienvenido al panel de administración</h1>
+        <p>Panel de Control: Supervisión de operaciones y registros diarios.</p>
+
+        <!--barra de busqueda-->
+        <header>
+        <div class="buscador">
+            <input type="text" placeholder="Buscar placa o cliente...">
+            <button>Buscar</button>
+        </div>
+    </header>
+    <div class="contenedor-principal" style="display: flex;">
+        
+        
+        <aside>
+            <nav>
+                <ul>
+                    <li>Tablero Principal</li>
+                    <li>Registrar Ingreso</li>
+                    <li>Gestión de ventas</li>
+                    <li>Rendimiento de Empleados</li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <main>
+            <!--Notas de venta-->
+<h2>Notas de venta</h2>
+<table class="nota-de-venta">
+    <thead>
+        <tr>
+            <th>Cantidad</th>
+            <th>Descripcion</th>
+            <th>Costo Unitario</th>
+            <th>Mano de obra</th>
+            <th>Costo total</th>
+            <th><button href="agregar">Agregar</button></th>
+        </tr>
+        
+    </thead>
+    <tbody>
+        
+    </tbody>
+</table>
+            <h2>Registro de vehiculo </h2>
+            
+            <section class="seccion-formulario">
+                <form>
+                    <label>Placa:</label>
+                    <input type="text" placeholder="ABC-123">
+                    
+                    <label>Asignación de Técnico:</label>
+                    <select>
+                        <option>Juan Pérez</option>
+                        <option>Luis Gómez</option>
+                    </select>
+
+                    <label>Costo de Mano de Obra:</label>
+                    <input type="number" placeholder="0.00">
+                    
+                    <button type="submit">Guardar Registro</button>
+                </form>
+
+                <div class="factura-viva">
+                    <h3>Ventas</h3>
+                    <p>Servicios: <span>$0.00</span></p>
+                    <hr>
+                    <h4>TOTAL ACUMULADO: $0.00</h4>
+                </div>
+            </section>
+
+            <section>
+                <h3>Seguimiento de Maestros</h3>
+                <table border="2">
+                    <thead>
+                        <tr>
+                            <th>Maestro</th>
+                            <th>Vehículos Hoy</th>
+                            <th>Total </th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Juan Pérez</td>
+                            <td>3</td>
+                            <td>$450.00</td>
+                            <td><span class="status-rojo">Activo</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+    </body>
+</html>

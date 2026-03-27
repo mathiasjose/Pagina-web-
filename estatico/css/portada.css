@@ -1,0 +1,240 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6; /* Gris muy claro para resaltar las tarjetas blancas */
+    color: #333;
+    line-height: 1.6;
+}
+
+a{
+    color:white;
+    background: #b33939;
+    justify-content:center;
+    margin:10px;
+    padding: 10px;
+    border-radius:5px;
+    font-family: monserrat;
+    
+}
+
+
+/* Header - El rostro del taller */
+header {
+    background-color: #2c3e50; /* Azul oscuro profesional */
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 5px solid #b33939; /* Tu rojo de marca */
+    font-family: monserrat;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-family: monserrat;
+}
+
+/* Contenedor Principal (Flexbox) */
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    flex-wrap: wrap; 
+    font-family: monserrat;
+}
+
+/* Estilo de Tarjetas (Columnas) */
+.columna, .columna-productos {
+    background: white;
+    flex: 1;
+    min-width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    font-family: monserrat;
+}
+
+.columna:hover, .columna-productos:hover {
+    transform: translateY(-5px);
+}
+
+/* Títulos de sección */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    border-left: 5px solid #b33939;
+    padding-left: 15px;
+    font-family: monserrat;
+}
+
+/* Listas de Servicios y Productos */
+ul {
+    list-style: none;
+    background-color: #b33939; /* Fondo rojo para el contenido */
+    padding: 20px;
+    border-radius: 10px;
+    color: white; /* Texto blanco para legibilidad */
+    flex-grow: 1;
+    font-family: monserrat;
+}
+
+ul li {
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    padding-bottom: 10px;
+    font-family: monserrat;
+}
+
+ul li:last-child {
+    border-bottom: none;
+    font-family: monserrat;
+}
+
+ul li strong {
+    color: #ffda79; /* Un amarillo suave para resaltar el título del servicio */
+    display: block;
+    font-size: 1.1rem;
+    font-family: monserrat;
+}
+
+/* Botón de Catálogo */
+.Boton-productos {
+    display: block;
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s;
+    font-family: monserrat;
+}
+
+.Boton-productos:hover {
+    background-color: #b33939;
+    font-family: monserrat;
+}
+
+/* Footer y Horarios */
+footer {
+    background-color: white;
+    margin-top: 50px;
+    padding: 40px 20px;
+    border-top: 1px solid #ddd;
+    font-family: monserrat;
+}
+
+.contenedor-horario {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: monserrat;
+}
+
+.Dias-atencion {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-top: 20px;
+    border: 1px dashed #ccc;
+    font-family: monserrat;
+}
+
+.note-taller {
+    display: block;
+    margin-top: 30px;
+    font-style: italic;
+    color: #7f8c8d;
+    font-weight: bold;
+    font-family: monserrat;
+}
+
+/* Responsividad para móviles */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column;
+    }
+}
+
+/* Fondo y contenedor del buscador */
+.buscador-seccion {
+    background-color: #2c3e50; /* Azul oscuro como tu header */
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 5px solid #b33939; /* Tu rojo de marca */
+}
+
+.buscador-contenedor h2 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+}
+
+/* Alineación de los controles */
+.buscador-controles {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap; /* Para que en celular no se amontone */
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Estilo de los campos */
+.buscador-controles input, 
+.buscador-controles select {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    min-width: 250px;
+}
+
+/* Botón de búsqueda */
+.btn-buscar {
+    background-color: #b33939;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-buscar:hover {
+    background-color: #d63031;
+    transform: scale(1.05);
+}
+
+/* Títulos de categorías (Audio, Iluminación, etc) */
+.categoria-titulo {
+    background-color: #f4f7f6;
+    padding: 15px 40px;
+    margin: 40px 0 20px 0;
+    border-left: 8px solid #b33939;
+    color: #2c3e50;
+}
+a{
+    width: auto;
+}
